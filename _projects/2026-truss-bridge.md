@@ -175,7 +175,7 @@ A = (π/4)(50.80² − 44.45²) = 475.0 mm², I = (π/64)(50.80⁴ − 44.45⁴)
 
 Example 1, top chord U2U3 (the most critical member):
 P<sub>cr</sub> = π²(68 900 N/mm²)(135 280 mm⁴) / (2000 mm)² = 23 000 N = 23.0 kN
-FoS = 23.0 / 11.48 = **2.00 ✓**
+FoS = 23.0 / 11.48 = **2.00 ✓** (11.48 kN is the force including self-weight, from the table in Section 4)
 
 Example 2, bottom chord L2L3 (tension):
 σ = 10 201 N / 123.2 mm² = 82.8 MPa → FoS = 276 / 82.8 = **3.33 ✓**
