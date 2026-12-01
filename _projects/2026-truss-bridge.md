@@ -267,6 +267,11 @@ The final design is a 6-panel aluminum Pratt truss, 2.0 m tall. The geometry is 
 | Midspan deflection | 15.7 mm ≤ 25 mm ✓ |
 | Total mass (both trusses) | 62.1 kg |
 
+**Engineering Recommendations**
+- The top chord needs to be placed sideways at each joint so it can't buckle out of plane. Since 2.0 m is too short for overhead bracing, the verticals should be rigidly connected to the floor beams.
+- The top chord is right at FoS = 2.00. For more margin, the next tube size up (2″ × 0.188″) raises it to about 2.7 for 4.7 kg more per truss.
+- Gusset plates, bolts, floor beams and the deck were not included in the mass, and a real design should also check wind and loads.
+
 ## AI Disclosure
 
 I used Claude to help make the figures and format this page.
