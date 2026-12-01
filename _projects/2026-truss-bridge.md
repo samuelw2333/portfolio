@@ -2,6 +2,12 @@
 layout: project
 title: Truss Bridge Design
 description: ENGRD 2020 design project.
+technologies:
+  - Statics
+  - Structural Analysis
+image: /assets/images/truss-hero.png
+imagealt: Pratt truss with members colored blue for tension and orange for compression, labeled with member forces in kN
+featured: true
 ---
 
 ## Executive Summary
