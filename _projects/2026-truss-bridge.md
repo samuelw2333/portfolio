@@ -2,10 +2,6 @@
 layout: project
 title: Truss Bridge Design
 description: ENGRD 2020 design project.
-technologies:
-  - Statics
-  - Structural Analysis
-featured: true
 ---
 
 ## Executive Summary
