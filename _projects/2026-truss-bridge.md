@@ -52,7 +52,7 @@ I sketched three common truss types, each with 6 panels of 2 m:
 
 ![Pratt, Howe and Warren truss sketches]({{ "/assets/images/truss-concepts.png" | relative_url }})
 
-I picked the **Pratt truss**. In a Pratt truss the long diagonals are in tension and only the short verticals and the top chord are in compression. Compression members can buckle, and buckling gets worse the longer the member is, so keeping them short saves weight. In the Howe truss the long diagonals are in compression, so they would need bigger tubes.
+I picked the **Pratt truss**. In a Pratt truss the long diagonals are in tension and only the short verticals and the top chord are in compression. 
 
 **Dimensioned drawing:**
 
@@ -140,7 +140,7 @@ Tension is positive. Because the truss is symmetric, I only solved the left half
 
 ### 5. Material and Cross-Section Selection
 
-**Cross-section:** I used **round tubes** because they have a large moment of inertia for their area, which helps against buckling, and they buckle the same in every direction. They also come in standard sizes.
+**Cross-section:** I used **round tubes** because they have a large moment of inertia for their area, which helps against buckling, and they buckle the same in every direction.
 
 **Material:** I compared aluminum and steel:
 
@@ -170,15 +170,11 @@ A = (π/4)(50.80² − 44.45²) = 475.0 mm², I = (π/64)(50.80⁴ − 44.45⁴)
 **Stress analysis**
 
 - Tension members: σ = F/A, FoS = σ<sub>y</sub> / σ
-- Compression members: Euler buckling with pinned ends, P<sub>cr</sub> = π²EI/L², FoS = P<sub>cr</sub> / F, using the size of F without the minus sign (buckling was always lower than yield)
-- I also made sure no compression tube had too thin a wall (D/t below about 27), so the wall wouldn't crumple locally.
+- Compression members: a long, slender member in compression fails by buckling (bending sideways) before it yields. I checked this with the Euler buckling formula for a pin-ended column, P<sub>cr</sub> = π²EI/L², which I looked up. FoS = P<sub>cr</sub> / F, using the size of F without the minus sign.
 
-Example 1, top chord U2U3 (the most critical member):
+Example 1, top chord U2U3:
 P<sub>cr</sub> = π²(68 900 N/mm²)(135 280 mm⁴) / (2000 mm)² = 23 000 N = 23.0 kN
-FoS = 23.0 / 11.48 = **2.00 ✓** (11.48 kN is the force including self-weight, from the table in Section 4)
-
-Example 2, bottom chord L2L3 (tension):
-σ = 10 201 N / 123.2 mm² = 82.8 MPa → FoS = 276 / 82.8 = **3.33 ✓**
+FoS = 23.0 / 11.48 = **2.00 ✓** 
 
 All members:
 
@@ -263,7 +259,7 @@ Mass = ρ · A · L for each member:
 
 ### 8. Final Design
 
-The final design is a 6-panel aluminum Pratt truss, 2.0 m tall. The geometry is in the dimensioned drawing in Section 1 and the tube sizes are in Section 5.
+The final design is a 6-panel aluminum Pratt truss, 2.0 m tall. The geometry is in Section 1 and the tube sizes are in Section 5.
 
 | Requirement | Result |
 |---|---|
@@ -271,6 +267,10 @@ The final design is a 6-panel aluminum Pratt truss, 2.0 m tall. The geometry is 
 | Midspan deflection | 15.7 mm ≤ 25 mm ✓ |
 | Total mass (both trusses) | 62.1 kg |
 
-## Reflection
+## AI Disclosure
 
-Picking a truss type where the long members are in tension made the biggest difference, since buckling of the compression members controlled most of the tube sizes. Solving the member forces by hand first and then checking each member for yield, buckling and deflection made it clear which members actually controlled the design.
+I used Claude to help make the figures and format this page.
+
+For the figures, I gave Claude my calculated numbers and some example truss diagrams from the textbook. Then I had it draw the truss model for my design. I checked each image as it went, and that's how I got the structure, FBD, and reaction PNGs on this page. All the numbers in them are from my own calculations. Claude didn't do any of the math.
+
+This was also my first time using GitHub, so Claude helped me with the page formatting: the tables, the subscripts, and the general layout. The work and calculations are all mine. Claude just helped me present them. 
