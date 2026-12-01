@@ -112,7 +112,7 @@ Tension is positive. Because the truss is symmetric, I only solved the left half
 **Check with method of sections** (cut through panel 3, moments about L3):
 7.50(6) − 1.25(6) − 2.50(4) − 2.50(2) + F<sub>U2U3</sub>(2.0) = 0 → F<sub>U2U3</sub> = −11.25 kN ✓
 
-**Self-weight:** each member's weight (ρ·A·L·g) was split half to each of its end joints. The trusses weigh 304.8 N, so the reactions become 7.65 kN each and the member forces go up by about 2%. The full results with self-weight:
+**Self-weight:** each member's weight (ρ·A·L·g) was split half to each of its end joints. The trusses weigh 304.8 N, which raises each reaction from 7.50 kN (pedestrian load only) to 7.65 kN and the member forces go up by about 2%. The full results with self-weight:
 
 | Member | L (m) | F, live only (kN) | F, live + self-weight (kN) | T/C |
 |---|---|---|---|---|
@@ -170,7 +170,7 @@ A = (π/4)(50.80² − 44.45²) = 475.0 mm², I = (π/64)(50.80⁴ − 44.45⁴)
 **Stress analysis**
 
 - Tension members: σ = F/A, FoS = σ<sub>y</sub> / σ
-- Compression members: Euler buckling with pinned ends, P<sub>cr</sub> = π²EI/L², FoS = P<sub>cr</sub> / |F| (buckling was always lower than yield)
+- Compression members: Euler buckling with pinned ends, P<sub>cr</sub> = π²EI/L², FoS = P<sub>cr</sub> / F, using the size of F without the minus sign (buckling was always lower than yield)
 - I also made sure no compression tube had too thin a wall (D/t below about 27), so the wall wouldn't crumple locally.
 
 Example 1, top chord U2U3 (the most critical member):
