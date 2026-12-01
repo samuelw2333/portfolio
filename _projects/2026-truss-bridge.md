@@ -1,13 +1,11 @@
 ---
 layout: project
-title: Pedestrian Truss Bridge Design
-description: ENGRD 2020 design project. A 12 m truss footbridge designed for a factor of safety of 2 and minimum weight.
+title: Truss Bridge Design
+description: ENGRD 2020 design project.
 technologies:
   - Statics
   - Structural Analysis
 featured: true
-image: /assets/images/truss-hero.png
-imagealt: Pratt truss with members colored blue for tension and orange for compression, labeled with member forces in kN
 ---
 
 ## Executive Summary
